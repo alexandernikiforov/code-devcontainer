@@ -1,0 +1,31 @@
+{
+  "name": "code-container",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:24",
+
+  // Configure tool-specific properties.
+  "customizations": {
+    // Configure properties specific to VS Code.
+    "vscode": {
+      // Add the IDs of extensions you want installed when the container is created.
+      "extensions": [
+//        "ms-azuretools.vscode-bicep"
+      ]
+    }
+  },
+
+  "features": {
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube:1.2.2": {
+    },
+    "ghcr.io/dhoeric/features/k9s:1": {
+    },
+    "ghcr.io/jsburckhardt/devcontainer-features/uv:1": {
+      "version": "0.10.9"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.14"
+    }
+  },
+
+  "postCreateCommand": "scripts/setup.sh"
+
+}
